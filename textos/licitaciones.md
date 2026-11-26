@@ -1,5 +1,5 @@
 # INFORMACIÓN PARA LICITACIONES Y PLIEGOS
-**Versión v1.0-8af5a4b**
+**Versión v1.1-f77bbfb**
 
 ## 1. Datos de la entidad
 

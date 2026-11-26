@@ -1,5 +1,5 @@
 # POLÍTICA DE PRIVACIDAD DE HELICE.APP
-**Versión v1.0-8af5a4b**
+**Versión v1.1-f77bbfb**
 
 ## 0. Quién es el responsable de esta política
 
