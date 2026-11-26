@@ -27,6 +27,7 @@ La Plataforma permite conectar cada Proyecto con servicios de terceros **usando 
 | **Posicionamiento y mapas** | **Google Search Console**, **Google Places** | Verificación del sitio del evento y datos de localización |
 | **Contenido multimedia** | **YouTube** | Publicación e incrustación de vídeos del evento |
 | **Sistemas corporativos** | **Oracle** y otros sistemas del propio Cliente vía API | Sincronización con el ERP, CRM o sistema de gestión del Cliente |
+| **Asistentes de inteligencia artificial** | El asistente que elija el Cliente o la persona usuaria (por ejemplo, **Claude**, **ChatGPT**, **Microsoft Copilot** o **Gemini**), conectado mediante el **MCP de Helice** | Consulta y gestión del Proyecto desde el asistente, con los permisos que configura el Cliente (cláusula 6 ter de los Términos y Condiciones) |
 
 Cuando el Cliente no configura un servicio propio de correo, los envíos del Proyecto se cursan a través del subencargado indicado en el apartado 1.
 

@@ -122,6 +122,13 @@ En el listado del panel la clave aparece enmascarada, mostrando solo sus primero
 - **Exclusión sistemática de datos sensibles.** El contenido enviado se construye a partir de una lista de exclusión: **nunca incluye la contraseña, los tokens de sesión, los datos de tarjeta, los identificadores de la pasarela de pago, los dispositivos ni las direcciones IP** del usuario.
 - **Control y trazabilidad.** Cada webhook registra su última respuesta, la fecha de la última ejecución y el número de ejecuciones acumuladas, y puede desactivarse en cualquier momento. Los envíos tienen un tiempo máximo de espera y no se reintentan de forma automática, de modo que un endpoint caído no genera reenvíos repetidos ni colas de datos pendientes.
 
+**Integraciones: asistentes de IA (MCP).** El Cliente puede permitir que las personas de su equipo trabajen con sus Proyectos desde su propio asistente de inteligencia artificial. El diseño contempla:
+
+- **Desactivado por defecto.** La conexión está apagada en cada Proyecto hasta que el Cliente la activa, y puede suspenderse en cualquier momento sin afectar a los demás Proyectos.
+- **Autenticación personal.** Cada persona autoriza su asistente iniciando sesión con su propia cuenta (OAuth). La dirección del conector no es secreta y, por sí sola, no da acceso. El asistente nunca accede a Proyectos en los que esa persona no tenga acceso.
+- **Permisos propios y mínimo privilegio.** En cada Proyecto, el Cliente fija para cada perfil un nivel (sin acceso, solo lectura, modificación o eliminación) y las áreas permitidas, con excepciones por persona, y puede ocultar secciones a todos los asistentes.
+- **Trazabilidad.** El panel muestra las conexiones existentes y registra cada petición de los asistentes con la persona, los datos enviados, el resultado y la dirección IP. Las conexiones sin uso durante 90 días caducan.
+
 **Gestión de vulnerabilidades.** Gooveris realiza **revisiones internas de seguridad del código**, cuyo resultado se traduce en un plan de corrección priorizado por gravedad. Las vulnerabilidades detectadas —propias o comunicadas por terceros— se clasifican, se corrigen conforme a esa prioridad y se despliegan siguiendo el procedimiento de cambios. Los componentes de sistema (servidor web, base de datos, servicios de red) se mantienen actualizados tras la comprobación de compatibilidad con la plataforma.
 
 ## 7. Resiliencia y continuidad
