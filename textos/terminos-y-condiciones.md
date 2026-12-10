@@ -1,5 +1,5 @@
 # TÉRMINOS Y CONDICIONES GENERALES DE HELICE.APP
-**Versión v1.1-f77bbfb**
+**Versión v1.1-263d73a**
 
 ## Índice
 

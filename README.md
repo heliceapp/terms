@@ -1,5 +1,5 @@
 # Documentos legales de Helice.app
-**Versión v1.1-f77bbfb**
+**Versión v1.1-263d73a**
 
 Textos legales **publicables** de Helice.app, servicio de GOOVERIS SOFTWARE S.L.
 

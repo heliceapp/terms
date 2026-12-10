@@ -1,5 +1,5 @@
 # AVISO LEGAL DE HELICE.APP
-**Versión v1.1-f77bbfb**
+**Versión v1.1-263d73a**
 
 ## 1. Identificación del prestador (art. 10 LSSI-CE)
 

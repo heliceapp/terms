@@ -1,5 +1,5 @@
 # POLÍTICA DE COOKIES DE HELICE.APP
-**Versión v1.1-f77bbfb**
+**Versión v1.1-263d73a**
 
 ## 1. Qué son las cookies
 
