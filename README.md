@@ -174,4 +174,4 @@ La política de cookies, el aviso legal, la política de uso razonable, la lista
 
 ---
 
-**GOOVERIS SOFTWARE S.L.** · CIF B56077100 · Avda. de la Torrecilla 16, Edificio La Torre II, Oficina 210, 14013 Córdoba · info@helice.app
+**GOOVERIS SOFTWARE S.L.** · CIF B56077100 · Avda. de la Torrecilla 36, Edificio La Torre II, Oficina 210, 14013 Córdoba · info@helice.app

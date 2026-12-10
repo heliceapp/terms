@@ -3,7 +3,7 @@
 
 ## 0. Quién es el responsable de esta política
 
-**GOOVERIS SOFTWARE S.L.** (en adelante, «Gooveris»), CIF B56077100, con domicilio en Avda. de la Torrecilla 16, Edificio La Torre II, Oficina 210, 14013 Córdoba (España), inscrita en el Registro Mercantil de Córdoba, tomo 2.585, folio 31, hoja CO-38.259, inscripción 1ª, es la responsable del tratamiento de los datos personales que se describen en el **Bloque 1** de esta política, y actúa como encargada del tratamiento en los términos del **Bloque 2**.
+**GOOVERIS SOFTWARE S.L.** (en adelante, «Gooveris»), CIF B56077100, con domicilio en Avda. de la Torrecilla 36, Edificio La Torre II, Oficina 210, 14013 Córdoba (España), inscrita en el Registro Mercantil de Córdoba, tomo 2.585, folio 31, hoja CO-38.259, inscripción 1ª, es la responsable del tratamiento de los datos personales que se describen en el **Bloque 1** de esta política, y actúa como encargada del tratamiento en los términos del **Bloque 2**.
 
 **Contacto para cuestiones de privacidad:** info@helice.app
 

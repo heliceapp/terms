@@ -35,7 +35,7 @@ Este dossier responde a los requisitos de seguridad, protección de datos e infr
 | **Razón social** | GOOVERIS SOFTWARE, S.L. |
 | **Nombre comercial** | Helice.app |
 | **CIF** | B56077100 |
-| **Domicilio social** | Avda. de la Torrecilla 16, 14013 Córdoba (España) |
+| **Domicilio social** | Avda. de la Torrecilla 36, 14013 Córdoba (España) |
 | **Datos registrales** | Registro Mercantil de Córdoba, tomo 2.585, folio 31, hoja CO-38.259, inscripción 1.ª |
 | **Contacto** | info@helice.app · https://www.helice.app |
 

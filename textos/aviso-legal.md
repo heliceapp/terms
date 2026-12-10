@@ -8,7 +8,7 @@ En cumplimiento del deber de información del artículo 10 de la Ley 34/2002, de
 - **Denominación social:** GOOVERIS SOFTWARE S.L. (en adelante, «Gooveris»)
 - **CIF:** B56077100
 - **Inscripción registral:** Registro Mercantil de Córdoba, tomo 2.585, folio 31, hoja CO-38.259, inscripción 1ª
-- **Domicilio social:** Avda. de la Torrecilla 16, Edificio La Torre II, Oficina 210, 14013 Córdoba (España)
+- **Domicilio social:** Avda. de la Torrecilla 36, Edificio La Torre II, Oficina 210, 14013 Córdoba (España)
 - **Correo electrónico de contacto:** info@helice.app
 - **Sitio web:** https://www.helice.app
 - **Producto:** Helice.app, plataforma SaaS de gestión de eventos

@@ -25,7 +25,7 @@ En cumplimiento de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad d
 - **Denominación social:** GOOVERIS SOFTWARE S.L. (en adelante, «GOOVERIS»)
 - **CIF:** B56077100
 - **Inscripción registral:** Registro Mercantil de Córdoba, tomo 2.585, folio 31, hoja CO-38.259, inscripción 1ª
-- **Domicilio social:** Avda. de la Torrecilla 16, Edificio La Torre II, Oficina 210, 14013 Córdoba (España)
+- **Domicilio social:** Avda. de la Torrecilla 36, Edificio La Torre II, Oficina 210, 14013 Córdoba (España)
 - **Correo electrónico de contacto:** info@helice.app
 - **Producto:** Helice.app (plataforma SaaS) · **Sitio web:** https://www.helice.app
 
@@ -330,7 +330,7 @@ Cuando el Cliente gestiona mediante la Plataforma datos personales de terceros (
 
 ## PARTE VIII — ACUERDO DE ENCARGO DE TRATAMIENTO DE DATOS (DPA)
 
-**D1. Partes y formalización.** GOOVERIS SOFTWARE S.L. (CIF B56077100, Avda. de la Torrecilla 16, Edificio La Torre II, Oficina 210, 14013 Córdoba, España), como **Encargado del Tratamiento**, y el **Cliente**, como **Responsable del Tratamiento**. Este acuerdo forma parte integrante de las Condiciones Generales de Helice.app y queda formalizado electrónicamente con su aceptación conforme a la cláusula 3 — siempre previa al inicio del tratamiento (cláusula 3.3) —, sin necesidad de firma adicional (art. 28.9 RGPD).
+**D1. Partes y formalización.** GOOVERIS SOFTWARE S.L. (CIF B56077100, Avda. de la Torrecilla 36, Edificio La Torre II, Oficina 210, 14013 Córdoba, España), como **Encargado del Tratamiento**, y el **Cliente**, como **Responsable del Tratamiento**. Este acuerdo forma parte integrante de las Condiciones Generales de Helice.app y queda formalizado electrónicamente con su aceptación conforme a la cláusula 3 — siempre previa al inicio del tratamiento (cláusula 3.3) —, sin necesidad de firma adicional (art. 28.9 RGPD).
 
 **D2. Objeto y duración.** Regula el tratamiento de datos personales que GOOVERIS realiza por cuenta del Cliente para prestar el servicio. Su vigencia coincide con la del contrato y **se extiende durante el periodo de conservación de la cláusula 12.3**, hasta la supresión o devolución efectivas de los datos, subsistiendo las obligaciones que por su naturaleza deban perdurar (confidencialidad).
 
